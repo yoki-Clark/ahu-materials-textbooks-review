@@ -1,0 +1,1163 @@
+{
+ "schema_version": 1,
+ "repo_name": "ahu-materials-textbooks-review",
+ "title": "教材与电子书",
+ "generated_at": "2026-12-15T19:56:25+08:00",
+ "content_bytes": 812377026,
+ "file_count": 29,
+ "categories": [
+  "版权待确认/教材与电子书"
+ ],
+ "flags": {
+  "copyright_review_book": 29,
+  "large_pdf_review": 10,
+  "no_license": 29,
+  "source_no_selling_teacher_ppt": 28,
+  "source_restricted_no_bulk_copy": 1,
+  "source_restricted_no_improper_dissemination": 1
+ },
+ "sources": [
+  "ic",
+  "internet",
+  "sbi"
+ ],
+ "materials": [
+  {
+   "id": "m_12face2bfaa590b3",
+   "title": "Python极简讲义_一本书入门数据分析与机器学习_张玉宏",
+   "category": "版权待确认/教材与电子书",
+   "course": "Python选修课教材",
+   "path": "版权待确认/教材与电子书/Python选修课教材/01_教材与参考书/Python极简讲义_一本书入门数据分析与机器学习_张玉宏.zip",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 23906131,
+   "sha256": "12face2bfaa590b3f28a99ca4ff45aff54308382715780013625f523582cd74d",
+   "ext": ".zip",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_restricted_no_improper_dissemination"
+   ],
+   "sources": [
+    {
+     "repo": "internet",
+     "path": "互联网学院Python选修课教材/Python极简讲义：一本书入门数据分析与机器学习（张玉宏）.zip",
+     "commit": "5e988c37ac06db770dac9e3e270c224f6a063e61",
+     "github_page_url": "https://github.com/Zeraora-807/AHU-Internet-Exams-Archive/blob/5e988c37ac06db770dac9e3e270c224f6a063e61/%E4%BA%92%E8%81%94%E7%BD%91%E5%AD%A6%E9%99%A2Python%E9%80%89%E4%BF%AE%E8%AF%BE%E6%95%99%E6%9D%90/Python%E6%9E%81%E7%AE%80%E8%AE%B2%E4%B9%89%EF%BC%9A%E4%B8%80%E6%9C%AC%E4%B9%A6%E5%85%A5%E9%97%A8%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%EF%BC%88%E5%BC%A0%E7%8E%89%E5%AE%8F%EF%BC%89.zip",
+     "raw_url": "https://raw.githubusercontent.com/Zeraora-807/AHU-Internet-Exams-Archive/5e988c37ac06db770dac9e3e270c224f6a063e61/%E4%BA%92%E8%81%94%E7%BD%91%E5%AD%A6%E9%99%A2Python%E9%80%89%E4%BF%AE%E8%AF%BE%E6%95%99%E6%9D%90/Python%E6%9E%81%E7%AE%80%E8%AE%B2%E4%B9%89%EF%BC%9A%E4%B8%80%E6%9C%AC%E4%B9%A6%E5%85%A5%E9%97%A8%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%EF%BC%88%E5%BC%A0%E7%8E%89%E5%AE%8F%EF%BC%89.zip",
+     "lfs": false
+    }
+   ],
+   "primary_source": {
+    "repo": "internet",
+    "path": "互联网学院Python选修课教材/Python极简讲义：一本书入门数据分析与机器学习（张玉宏）.zip",
+    "commit": "5e988c37ac06db770dac9e3e270c224f6a063e61",
+    "github_page_url": "https://github.com/Zeraora-807/AHU-Internet-Exams-Archive/blob/5e988c37ac06db770dac9e3e270c224f6a063e61/%E4%BA%92%E8%81%94%E7%BD%91%E5%AD%A6%E9%99%A2Python%E9%80%89%E4%BF%AE%E8%AF%BE%E6%95%99%E6%9D%90/Python%E6%9E%81%E7%AE%80%E8%AE%B2%E4%B9%89%EF%BC%9A%E4%B8%80%E6%9C%AC%E4%B9%A6%E5%85%A5%E9%97%A8%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%EF%BC%88%E5%BC%A0%E7%8E%89%E5%AE%8F%EF%BC%89.zip",
+    "raw_url": "https://raw.githubusercontent.com/Zeraora-807/AHU-Internet-Exams-Archive/5e988c37ac06db770dac9e3e270c224f6a063e61/%E4%BA%92%E8%81%94%E7%BD%91%E5%AD%A6%E9%99%A2Python%E9%80%89%E4%BF%AE%E8%AF%BE%E6%95%99%E6%9D%90/Python%E6%9E%81%E7%AE%80%E8%AE%B2%E4%B9%89%EF%BC%9A%E4%B8%80%E6%9C%AC%E4%B9%A6%E5%85%A5%E9%97%A8%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%EF%BC%88%E5%BC%A0%E7%8E%89%E5%AE%8F%EF%BC%89.zip",
+    "lfs": false
+   }
+  },
+  {
+   "id": "m_33d750a43f2a9a1f",
+   "title": "大学物理实验",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二上/大学物理实验.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 40668839,
+   "sha256": "33d750a43f2a9a1f54c690586d49b4a00137c21f4eb33e4e46bb3f374df6d214",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二上/大学物理实验.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二上/大学物理实验.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_a5b2953a7b86dfe9",
+   "title": "数学物理方法",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二上/数学物理方法.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 48471860,
+   "sha256": "a5b2953a7b86dfe935a266c76b2a85ba0919c0491a3e425bff627f7acfd61cd2",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二上/数学物理方法.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二上/数学物理方法.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_62f46a2a04c2124c",
+   "title": "数学物理方法习题全解",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二上/数学物理方法习题全解.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 9217017,
+   "sha256": "62f46a2a04c2124c1bd20c47b469c3a8bd0e8eaa904f72b1c92f2f8298e4718a",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二上/数学物理方法习题全解电子书.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%E7%94%B5%E5%AD%90%E4%B9%A6.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%E7%94%B5%E5%AD%90%E4%B9%A6.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二上/数学物理方法习题全解电子书.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%E7%94%B5%E5%AD%90%E4%B9%A6.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%E7%94%B5%E5%AD%90%E4%B9%A6.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_6464b14905c3e3a5",
+   "title": "概率论与数理统计",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二上/概率论与数理统计.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 2348965,
+   "sha256": "6464b14905c3e3a50c48167e358058276f0f99bb9f340a305cd90ee83897a3ab",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二上/概率论与数理统计.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二上/概率论与数理统计.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_4d31902c0e377631",
+   "title": "线性代数",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二上/线性代数.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 2746773,
+   "sha256": "4d31902c0e37763196cf16c9ff14247d7f1488e93615d448bae764a07c3b999c",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二上/线性代数.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二上/线性代数.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_ba22231675d2d302",
+   "title": "线性代数_第5版_Gilbert_Strang",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二上/线性代数_第5版_Gilbert_Strang.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 19655772,
+   "sha256": "ba22231675d2d302715bf1bdab58e5eac8aa591088cdf9372605b84602471f9e",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二上/线性代数（第5版） (Gilbert Strang (吉尔伯特·斯特朗）) (Z-Library).pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%EF%BC%88%E7%AC%AC5%E7%89%88%EF%BC%89%20%28Gilbert%20Strang%20%28%E5%90%89%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E6%96%AF%E7%89%B9%E6%9C%97%EF%BC%89%29%20%28Z-Library%29.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%EF%BC%88%E7%AC%AC5%E7%89%88%EF%BC%89%20%28Gilbert%20Strang%20%28%E5%90%89%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E6%96%AF%E7%89%B9%E6%9C%97%EF%BC%89%29%20%28Z-Library%29.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二上/线性代数（第5版） (Gilbert Strang (吉尔伯特·斯特朗）) (Z-Library).pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%EF%BC%88%E7%AC%AC5%E7%89%88%EF%BC%89%20%28Gilbert%20Strang%20%28%E5%90%89%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E6%96%AF%E7%89%B9%E6%9C%97%EF%BC%89%29%20%28Z-Library%29.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%EF%BC%88%E7%AC%AC5%E7%89%88%EF%BC%89%20%28Gilbert%20Strang%20%28%E5%90%89%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E6%96%AF%E7%89%B9%E6%9C%97%EF%BC%89%29%20%28Z-Library%29.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_65363db99495755f",
+   "title": "量子力学基础与固体物理学",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二上/量子力学基础与固体物理学.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 41972290,
+   "sha256": "65363db99495755f748494e0e7d9d575b87d10f0f7e0557327e88b42f53993eb",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二上/量子力学基础与固体物理学.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6%E5%9F%BA%E7%A1%80%E4%B8%8E%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6%E5%9F%BA%E7%A1%80%E4%B8%8E%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二上/量子力学基础与固体物理学.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6%E5%9F%BA%E7%A1%80%E4%B8%8E%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6%E5%9F%BA%E7%A1%80%E4%B8%8E%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_7ee08ff346994e56",
+   "title": "信号与系统_上册_同步辅导及习题全解",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/信号与系统/信号与系统_上册_同步辅导及习题全解.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 44080908,
+   "sha256": "7ee08ff346994e562b0c617387e4bdb47b5d5fcd95efbe092d51f4d5b2b96950",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/信号与系统/13262451_信号与系统  上  同步辅导及习题全解.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/13262451_%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8A%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/13262451_%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8A%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/信号与系统/13262451_信号与系统  上  同步辅导及习题全解.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/13262451_%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8A%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/13262451_%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8A%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_c80bdd32a1ee30ab",
+   "title": "信号与系统_下册_同步辅导及习题全解_孙雨雷_2012",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/信号与系统/信号与系统_下册_同步辅导及习题全解_孙雨雷_2012.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 78812193,
+   "sha256": "c80bdd32a1ee30ab3bed3d318c407c8e2c850caf500ed8132504a63db2c310ff",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/信号与系统/信号与系统  下  同步辅导及习题全解 -- 孙雨雷主编 -- 2012 -- 北京：中国水利水电出版社 -- 9787508498706 -- 8f190e4319a20da0f73f88e5cb610a34 -- Anna’s Archive_2.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8B%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%20--%20%E5%AD%99%E9%9B%A8%E9%9B%B7%E4%B8%BB%E7%BC%96%20--%202012%20--%20%E5%8C%97%E4%BA%AC%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E6%B0%B4%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE%20--%209787508498706%20--%208f190e4319a20da0f73f88e5cb610a34%20--%20Anna%E2%80%99s%20Archive_2.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8B%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%20--%20%E5%AD%99%E9%9B%A8%E9%9B%B7%E4%B8%BB%E7%BC%96%20--%202012%20--%20%E5%8C%97%E4%BA%AC%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E6%B0%B4%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE%20--%209787508498706%20--%208f190e4319a20da0f73f88e5cb610a34%20--%20Anna%E2%80%99s%20Archive_2.pdf",
+     "lfs": true
+    },
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/信号与系统/信号与系统  下  同步辅导及习题全解 -- 孙雨雷主编 -- 2012 -- 北京：中国水利水电出版社 -- 9787508498706 -- 8f190e4319a20da0f73f88e5cb610a34 -- Anna’s Archive_4.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8B%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%20--%20%E5%AD%99%E9%9B%A8%E9%9B%B7%E4%B8%BB%E7%BC%96%20--%202012%20--%20%E5%8C%97%E4%BA%AC%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E6%B0%B4%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE%20--%209787508498706%20--%208f190e4319a20da0f73f88e5cb610a34%20--%20Anna%E2%80%99s%20Archive_4.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8B%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%20--%20%E5%AD%99%E9%9B%A8%E9%9B%B7%E4%B8%BB%E7%BC%96%20--%202012%20--%20%E5%8C%97%E4%BA%AC%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E6%B0%B4%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE%20--%209787508498706%20--%208f190e4319a20da0f73f88e5cb610a34%20--%20Anna%E2%80%99s%20Archive_4.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/信号与系统/信号与系统  下  同步辅导及习题全解 -- 孙雨雷主编 -- 2012 -- 北京：中国水利水电出版社 -- 9787508498706 -- 8f190e4319a20da0f73f88e5cb610a34 -- Anna’s Archive_2.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8B%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%20--%20%E5%AD%99%E9%9B%A8%E9%9B%B7%E4%B8%BB%E7%BC%96%20--%202012%20--%20%E5%8C%97%E4%BA%AC%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E6%B0%B4%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE%20--%209787508498706%20--%208f190e4319a20da0f73f88e5cb610a34%20--%20Anna%E2%80%99s%20Archive_2.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%20%20%E4%B8%8B%20%20%E5%90%8C%E6%AD%A5%E8%BE%85%E5%AF%BC%E5%8F%8A%E4%B9%A0%E9%A2%98%E5%85%A8%E8%A7%A3%20--%20%E5%AD%99%E9%9B%A8%E9%9B%B7%E4%B8%BB%E7%BC%96%20--%202012%20--%20%E5%8C%97%E4%BA%AC%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E6%B0%B4%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE%20--%209787508498706%20--%208f190e4319a20da0f73f88e5cb610a34%20--%20Anna%E2%80%99s%20Archive_2.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_68214396314169cd",
+   "title": "信号与系统_第2版_奥本海姆_刘树棠译",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/信号与系统/信号与系统_第2版_奥本海姆_刘树棠译.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 45510945,
+   "sha256": "68214396314169cda6c746b6c2b8df2f532fb42d30f81be6a4b786d26513ab57",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/信号与系统/信号与系统（第2版） (奥本海姆（刘树棠译）) .pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89%20%28%E5%A5%A5%E6%9C%AC%E6%B5%B7%E5%A7%86%EF%BC%88%E5%88%98%E6%A0%91%E6%A3%A0%E8%AF%91%EF%BC%89%29%20.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89%20%28%E5%A5%A5%E6%9C%AC%E6%B5%B7%E5%A7%86%EF%BC%88%E5%88%98%E6%A0%91%E6%A3%A0%E8%AF%91%EF%BC%89%29%20.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/信号与系统/信号与系统（第2版） (奥本海姆（刘树棠译）) .pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89%20%28%E5%A5%A5%E6%9C%AC%E6%B5%B7%E5%A7%86%EF%BC%88%E5%88%98%E6%A0%91%E6%A3%A0%E8%AF%91%EF%BC%89%29%20.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89%20%28%E5%A5%A5%E6%9C%AC%E6%B5%B7%E5%A7%86%EF%BC%88%E5%88%98%E6%A0%91%E6%A3%A0%E8%AF%91%EF%BC%89%29%20.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_10d306ff84e86b48",
+   "title": "信号与系统_第三版_上册_郑君里_应启珩_杨为理",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/信号与系统/信号与系统_第三版_上册_郑君里_应启珩_杨为理.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 15284823,
+   "sha256": "10d306ff84e86b481416f9078618de2a72fb0edecc87269348c3caa143c05915",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/信号与系统/信号与系统第三版上册 (郑君里 应启珩 杨为理) .pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E4%B8%8A%E5%86%8C%20%28%E9%83%91%E5%90%9B%E9%87%8C%20%E5%BA%94%E5%90%AF%E7%8F%A9%20%E6%9D%A8%E4%B8%BA%E7%90%86%29%20.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E4%B8%8A%E5%86%8C%20%28%E9%83%91%E5%90%9B%E9%87%8C%20%E5%BA%94%E5%90%AF%E7%8F%A9%20%E6%9D%A8%E4%B8%BA%E7%90%86%29%20.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/信号与系统/信号与系统第三版上册 (郑君里 应启珩 杨为理) .pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E4%B8%8A%E5%86%8C%20%28%E9%83%91%E5%90%9B%E9%87%8C%20%E5%BA%94%E5%90%AF%E7%8F%A9%20%E6%9D%A8%E4%B8%BA%E7%90%86%29%20.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E4%B8%8A%E5%86%8C%20%28%E9%83%91%E5%90%9B%E9%87%8C%20%E5%BA%94%E5%90%AF%E7%8F%A9%20%E6%9D%A8%E4%B8%BA%E7%90%86%29%20.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_702af6dd47e9f05b",
+   "title": "信号与系统_第三版_下册_郑君里_应启珩_杨为理",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/信号与系统/信号与系统_第三版_下册_郑君里_应启珩_杨为理.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 12703638,
+   "sha256": "702af6dd47e9f05b8b2567d54a35708330fba62cdf8b50c40c0efa874227d86c",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/信号与系统/信号与系统第三版下册 (郑君里 应启珩 杨为理) .pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E4%B8%8B%E5%86%8C%20%28%E9%83%91%E5%90%9B%E9%87%8C%20%E5%BA%94%E5%90%AF%E7%8F%A9%20%E6%9D%A8%E4%B8%BA%E7%90%86%29%20.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E4%B8%8B%E5%86%8C%20%28%E9%83%91%E5%90%9B%E9%87%8C%20%E5%BA%94%E5%90%AF%E7%8F%A9%20%E6%9D%A8%E4%B8%BA%E7%90%86%29%20.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/信号与系统/信号与系统第三版下册 (郑君里 应启珩 杨为理) .pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E4%B8%8B%E5%86%8C%20%28%E9%83%91%E5%90%9B%E9%87%8C%20%E5%BA%94%E5%90%AF%E7%8F%A9%20%E6%9D%A8%E4%B8%BA%E7%90%86%29%20.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E4%B8%8B%E5%86%8C%20%28%E9%83%91%E5%90%9B%E9%87%8C%20%E5%BA%94%E5%90%AF%E7%8F%A9%20%E6%9D%A8%E4%B8%BA%E7%90%86%29%20.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_b11168fc501bbb57",
+   "title": "信号与系统_第三版_习题解析_谷源涛",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/信号与系统/信号与系统_第三版_习题解析_谷源涛.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 13268894,
+   "sha256": "b11168fc501bbb57344148c6ad100beaa0bae511d7b424917b7020961267f181",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/信号与系统/信号与系统(第三版)习题解析 (谷源涛) .pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%28%E7%AC%AC%E4%B8%89%E7%89%88%29%E4%B9%A0%E9%A2%98%E8%A7%A3%E6%9E%90%20%28%E8%B0%B7%E6%BA%90%E6%B6%9B%29%20.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%28%E7%AC%AC%E4%B8%89%E7%89%88%29%E4%B9%A0%E9%A2%98%E8%A7%A3%E6%9E%90%20%28%E8%B0%B7%E6%BA%90%E6%B6%9B%29%20.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/信号与系统/信号与系统(第三版)习题解析 (谷源涛) .pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%28%E7%AC%AC%E4%B8%89%E7%89%88%29%E4%B9%A0%E9%A2%98%E8%A7%A3%E6%9E%90%20%28%E8%B0%B7%E6%BA%90%E6%B6%9B%29%20.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%28%E7%AC%AC%E4%B8%89%E7%89%88%29%E4%B9%A0%E9%A2%98%E8%A7%A3%E6%9E%90%20%28%E8%B0%B7%E6%BA%90%E6%B6%9B%29%20.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_312441d7b159283c",
+   "title": "半导体物理学_习题集及详解",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/半导体物理/半导体物理学_习题集及详解.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 30749908,
+   "sha256": "312441d7b159283cccd88a3aea7f3107a6b155928e5da18e6dfa8889764c968c",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/半导体物理/半导体物理学 学习题集及详解.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%20%E5%AD%A6%E4%B9%A0%E9%A2%98%E9%9B%86%E5%8F%8A%E8%AF%A6%E8%A7%A3.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%20%E5%AD%A6%E4%B9%A0%E9%A2%98%E9%9B%86%E5%8F%8A%E8%AF%A6%E8%A7%A3.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/半导体物理/半导体物理学 学习题集及详解.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%20%E5%AD%A6%E4%B9%A0%E9%A2%98%E9%9B%86%E5%8F%8A%E8%AF%A6%E8%A7%A3.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%20%E5%AD%A6%E4%B9%A0%E9%A2%98%E9%9B%86%E5%8F%8A%E8%AF%A6%E8%A7%A3.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_e57cf8a2b0d1dede",
+   "title": "半导体物理学_刘恩科_习题答案",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/半导体物理/半导体物理学_刘恩科_习题答案.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 4022414,
+   "sha256": "e57cf8a2b0d1deded0264f2a1f38724f20189de7ae9eee52428ad031c8fd5165",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/半导体物理/eetop.cn_00_2半导体物理学_刘恩科_习题答案.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/eetop.cn_00_2%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6_%E5%88%98%E6%81%A9%E7%A7%91_%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/eetop.cn_00_2%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6_%E5%88%98%E6%81%A9%E7%A7%91_%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/半导体物理/eetop.cn_00_2半导体物理学_刘恩科_习题答案.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/eetop.cn_00_2%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6_%E5%88%98%E6%81%A9%E7%A7%91_%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/eetop.cn_00_2%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6_%E5%88%98%E6%81%A9%E7%A7%91_%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_0a40bd5a202351d2",
+   "title": "半导体物理学_第8版_刘恩科_朱秉升_罗晋生",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/半导体物理/半导体物理学_第8版_刘恩科_朱秉升_罗晋生.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 51144409,
+   "sha256": "0a40bd5a202351d2ae98d244f639ddc0bf29e6fe747d09b830e53b925714f689",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/半导体物理/半导体物理学（第8版） (刘恩科 朱秉升 罗晋生 等) .pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E7%AC%AC8%E7%89%88%EF%BC%89%20%28%E5%88%98%E6%81%A9%E7%A7%91%20%E6%9C%B1%E7%A7%89%E5%8D%87%20%E7%BD%97%E6%99%8B%E7%94%9F%20%E7%AD%89%29%20.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E7%AC%AC8%E7%89%88%EF%BC%89%20%28%E5%88%98%E6%81%A9%E7%A7%91%20%E6%9C%B1%E7%A7%89%E5%8D%87%20%E7%BD%97%E6%99%8B%E7%94%9F%20%E7%AD%89%29%20.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/半导体物理/半导体物理学（第8版） (刘恩科 朱秉升 罗晋生 等) .pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E7%AC%AC8%E7%89%88%EF%BC%89%20%28%E5%88%98%E6%81%A9%E7%A7%91%20%E6%9C%B1%E7%A7%89%E5%8D%87%20%E7%BD%97%E6%99%8B%E7%94%9F%20%E7%AD%89%29%20.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E7%AC%AC8%E7%89%88%EF%BC%89%20%28%E5%88%98%E6%81%A9%E7%A7%91%20%E6%9C%B1%E7%A7%89%E5%8D%87%20%E7%BD%97%E6%99%8B%E7%94%9F%20%E7%AD%89%29%20.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_fec009c7a34785ce",
+   "title": "半导体物理学_第七版_刘恩科_完整课后题答案",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/半导体物理/半导体物理学_第七版_刘恩科_完整课后题答案.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 987116,
+   "sha256": "fec009c7a34785ce01d86cd39aff931f43126eac47d258baa6ecfca479aa7a0e",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/半导体物理/教材-半导体物理学(刘恩科)第七版_完整课后题答案.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E6%95%99%E6%9D%90-%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%28%E5%88%98%E6%81%A9%E7%A7%91%29%E7%AC%AC%E4%B8%83%E7%89%88_%E5%AE%8C%E6%95%B4%E8%AF%BE%E5%90%8E%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E6%95%99%E6%9D%90-%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%28%E5%88%98%E6%81%A9%E7%A7%91%29%E7%AC%AC%E4%B8%83%E7%89%88_%E5%AE%8C%E6%95%B4%E8%AF%BE%E5%90%8E%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/半导体物理/教材-半导体物理学(刘恩科)第七版_完整课后题答案.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E6%95%99%E6%9D%90-%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%28%E5%88%98%E6%81%A9%E7%A7%91%29%E7%AC%AC%E4%B8%83%E7%89%88_%E5%AE%8C%E6%95%B4%E8%AF%BE%E5%90%8E%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E6%95%99%E6%9D%90-%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%28%E5%88%98%E6%81%A9%E7%A7%91%29%E7%AC%AC%E4%B8%83%E7%89%88_%E5%AE%8C%E6%95%B4%E8%AF%BE%E5%90%8E%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_54a76e77aeb85077",
+   "title": "半导体物理学_第八版_刘恩科_课后习题答案",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/半导体物理/半导体物理学_第八版_刘恩科_课后习题答案.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 11668224,
+   "sha256": "54a76e77aeb850777b9b8c7f8e65ee64588b29dce0d0cdc2ae981591a37dc8c9",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/半导体物理/刘恩科半导体物理第八版课后习题答案.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%88%98%E6%81%A9%E7%A7%91%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E7%AC%AC%E5%85%AB%E7%89%88%E8%AF%BE%E5%90%8E%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%88%98%E6%81%A9%E7%A7%91%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E7%AC%AC%E5%85%AB%E7%89%88%E8%AF%BE%E5%90%8E%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/半导体物理/刘恩科半导体物理第八版课后习题答案.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%88%98%E6%81%A9%E7%A7%91%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E7%AC%AC%E5%85%AB%E7%89%88%E8%AF%BE%E5%90%8E%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%88%98%E6%81%A9%E7%A7%91%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E7%AC%AC%E5%85%AB%E7%89%88%E8%AF%BE%E5%90%8E%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_8c6ae4d3e5ccbf78",
+   "title": "半导体物理学_第八版_刘恩科_部分习题答案",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/半导体物理/半导体物理学_第八版_刘恩科_部分习题答案.doc",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 1222878,
+   "sha256": "8c6ae4d3e5ccbf780adaa222b06adafd96d12b798333325b369dba2f1a691b3e",
+   "ext": ".doc",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/半导体物理/半导体物理学第8版刘恩科部分习题答案.doc",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%E7%AC%AC8%E7%89%88%E5%88%98%E6%81%A9%E7%A7%91%E9%83%A8%E5%88%86%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.doc",
+     "raw_url": "https://raw.githubusercontent.com/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%E7%AC%AC8%E7%89%88%E5%88%98%E6%81%A9%E7%A7%91%E9%83%A8%E5%88%86%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.doc",
+     "lfs": false
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/半导体物理/半导体物理学第8版刘恩科部分习题答案.doc",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%E7%AC%AC8%E7%89%88%E5%88%98%E6%81%A9%E7%A7%91%E9%83%A8%E5%88%86%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.doc",
+    "raw_url": "https://raw.githubusercontent.com/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%E7%AC%AC8%E7%89%88%E5%88%98%E6%81%A9%E7%A7%91%E9%83%A8%E5%88%86%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.doc",
+    "lfs": false
+   }
+  },
+  {
+   "id": "m_3cd54c714e945c09",
+   "title": "半导体物理学_第八版_刘恩科_部分习题答案_文档转换版",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/半导体物理/半导体物理学_第八版_刘恩科_部分习题答案_文档转换版.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 6793200,
+   "sha256": "3cd54c714e945c093e1b5ed9731864932df5022ba63b7c5e4d7c9086f760f1c3",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/半导体物理/半导体物理学第8版刘恩科部分习题答案.docx-原创力文档.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%E7%AC%AC8%E7%89%88%E5%88%98%E6%81%A9%E7%A7%91%E9%83%A8%E5%88%86%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.docx-%E5%8E%9F%E5%88%9B%E5%8A%9B%E6%96%87%E6%A1%A3.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%E7%AC%AC8%E7%89%88%E5%88%98%E6%81%A9%E7%A7%91%E9%83%A8%E5%88%86%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.docx-%E5%8E%9F%E5%88%9B%E5%8A%9B%E6%96%87%E6%A1%A3.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/半导体物理/半导体物理学第8版刘恩科部分习题答案.docx-原创力文档.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%E7%AC%AC8%E7%89%88%E5%88%98%E6%81%A9%E7%A7%91%E9%83%A8%E5%88%86%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.docx-%E5%8E%9F%E5%88%9B%E5%8A%9B%E6%96%87%E6%A1%A3.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6%E7%AC%AC8%E7%89%88%E5%88%98%E6%81%A9%E7%A7%91%E9%83%A8%E5%88%86%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.docx-%E5%8E%9F%E5%88%9B%E5%8A%9B%E6%96%87%E6%A1%A3.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_5e6fbdb2e5782ebb",
+   "title": "电磁场与电磁波_未上传说明",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/电磁场与电磁波_未上传说明.md",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 85,
+   "sha256": "5e6fbdb2e5782ebb5fb689cdbe77b2f68c468ba77ced9d7388587a9281e87ea3",
+   "ext": ".md",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/电磁场与电磁波.md",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%94%B5%E7%A3%81%E5%9C%BA%E4%B8%8E%E7%94%B5%E7%A3%81%E6%B3%A2.md",
+     "raw_url": "https://raw.githubusercontent.com/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%94%B5%E7%A3%81%E5%9C%BA%E4%B8%8E%E7%94%B5%E7%A3%81%E6%B3%A2.md",
+     "lfs": false
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/电磁场与电磁波.md",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%94%B5%E7%A3%81%E5%9C%BA%E4%B8%8E%E7%94%B5%E7%A3%81%E6%B3%A2.md",
+    "raw_url": "https://raw.githubusercontent.com/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%94%B5%E7%A3%81%E5%9C%BA%E4%B8%8E%E7%94%B5%E7%A3%81%E6%B3%A2.md",
+    "lfs": false
+   }
+  },
+  {
+   "id": "m_e51f57d43123971a",
+   "title": "离散数学_可搜索版",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/离散数学/离散数学_可搜索版.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 15429629,
+   "sha256": "e51f57d43123971ace70bdc45ead9f3509fdca5443c6307c6fe62e2ebfe452bb",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/离散数学/离散数学可搜索版.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E5%8F%AF%E6%90%9C%E7%B4%A2%E7%89%88.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E5%8F%AF%E6%90%9C%E7%B4%A2%E7%89%88.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/离散数学/离散数学可搜索版.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E5%8F%AF%E6%90%9C%E7%B4%A2%E7%89%88.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E5%8F%AF%E6%90%9C%E7%B4%A2%E7%89%88.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_a8d3c257ba0ea100",
+   "title": "离散数学_第六版_耿素云_屈婉玲_张立昂",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/离散数学/离散数学_第六版_耿素云_屈婉玲_张立昂.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 103993926,
+   "sha256": "a8d3c257ba0ea1006d91525e9f8d78efb991e1d868e1ade5fb40c74c4136b9c3",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/离散数学/离散数学（第六版） (耿素云 屈婉玲 张立昂).pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89%20%28%E8%80%BF%E7%B4%A0%E4%BA%91%20%E5%B1%88%E5%A9%89%E7%8E%B2%20%E5%BC%A0%E7%AB%8B%E6%98%82%29.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89%20%28%E8%80%BF%E7%B4%A0%E4%BA%91%20%E5%B1%88%E5%A9%89%E7%8E%B2%20%E5%BC%A0%E7%AB%8B%E6%98%82%29.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/离散数学/离散数学（第六版） (耿素云 屈婉玲 张立昂).pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89%20%28%E8%80%BF%E7%B4%A0%E4%BA%91%20%E5%B1%88%E5%A9%89%E7%8E%B2%20%E5%BC%A0%E7%AB%8B%E6%98%82%29.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89%20%28%E8%80%BF%E7%B4%A0%E4%BA%91%20%E5%B1%88%E5%A9%89%E7%8E%B2%20%E5%BC%A0%E7%AB%8B%E6%98%82%29.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_489dd2684efbbf80",
+   "title": "离散数学题解_第五版_耿素云_屈婉玲_张立昂_2013",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/离散数学/离散数学题解_第五版_耿素云_屈婉玲_张立昂_2013.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 29269724,
+   "sha256": "489dd2684efbbf80ffe9a0fb55221bb76539b320af38a7aa22973400a23958f5",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/离散数学/离散数学题解（第五版） -- 耿素云、屈婉玲、张立昂 -- 第五版, 2013 -- 清华大学出版社.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E9%A2%98%E8%A7%A3%EF%BC%88%E7%AC%AC%E4%BA%94%E7%89%88%EF%BC%89%20--%20%E8%80%BF%E7%B4%A0%E4%BA%91%E3%80%81%E5%B1%88%E5%A9%89%E7%8E%B2%E3%80%81%E5%BC%A0%E7%AB%8B%E6%98%82%20--%20%E7%AC%AC%E4%BA%94%E7%89%88%2C%202013%20--%20%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E9%A2%98%E8%A7%A3%EF%BC%88%E7%AC%AC%E4%BA%94%E7%89%88%EF%BC%89%20--%20%E8%80%BF%E7%B4%A0%E4%BA%91%E3%80%81%E5%B1%88%E5%A9%89%E7%8E%B2%E3%80%81%E5%BC%A0%E7%AB%8B%E6%98%82%20--%20%E7%AC%AC%E4%BA%94%E7%89%88%2C%202013%20--%20%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/离散数学/离散数学题解（第五版） -- 耿素云、屈婉玲、张立昂 -- 第五版, 2013 -- 清华大学出版社.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E9%A2%98%E8%A7%A3%EF%BC%88%E7%AC%AC%E4%BA%94%E7%89%88%EF%BC%89%20--%20%E8%80%BF%E7%B4%A0%E4%BA%91%E3%80%81%E5%B1%88%E5%A9%89%E7%8E%B2%E3%80%81%E5%BC%A0%E7%AB%8B%E6%98%82%20--%20%E7%AC%AC%E4%BA%94%E7%89%88%2C%202013%20--%20%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E9%A2%98%E8%A7%A3%EF%BC%88%E7%AC%AC%E4%BA%94%E7%89%88%EF%BC%89%20--%20%E8%80%BF%E7%B4%A0%E4%BA%91%E3%80%81%E5%B1%88%E5%A9%89%E7%8E%B2%E3%80%81%E5%BC%A0%E7%AB%8B%E6%98%82%20--%20%E7%AC%AC%E4%BA%94%E7%89%88%2C%202013%20--%20%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_53e110e9cc925f8a",
+   "title": "离散数学题解_第六版_1-30",
+   "category": "版权待确认/教材与电子书",
+   "course": "安大课本电子书",
+   "path": "版权待确认/教材与电子书/安大课本电子书/01_教材与参考书/大二下/离散数学/离散数学题解_第六版_1-30.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 28533994,
+   "sha256": "53e110e9cc925f8a3b91ecbc9499467cacaef41c9f2e6998d45f1420c69560bf",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "安大课本电子书/大二下/离散数学/离散数学题解（第六版）_1-30.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E9%A2%98%E8%A7%A3%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89_1-30.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E9%A2%98%E8%A7%A3%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89_1-30.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "安大课本电子书/大二下/离散数学/离散数学题解（第六版）_1-30.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E9%A2%98%E8%A7%A3%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89_1-30.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E5%AE%89%E5%A4%A7%E8%AF%BE%E6%9C%AC%E7%94%B5%E5%AD%90%E4%B9%A6/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E9%A2%98%E8%A7%A3%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89_1-30.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_f7c2a81f1ed77028",
+   "title": "CMOS_Allen",
+   "category": "版权待确认/教材与电子书",
+   "course": "模电四大圣经",
+   "path": "版权待确认/教材与电子书/模电四大圣经/01_教材与参考书/CMOS_Allen.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 52866165,
+   "sha256": "f7c2a81f1ed77028dee60afd134b81b8569d08470c4474437aceb45c0e721ed3",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "模电四大圣经/CMOS.Allen.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/CMOS.Allen.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/CMOS.Allen.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "模电四大圣经/CMOS.Allen.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/CMOS.Allen.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/CMOS.Allen.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_449b784ca3694078",
+   "title": "Gray",
+   "category": "版权待确认/教材与电子书",
+   "course": "模电四大圣经",
+   "path": "版权待确认/教材与电子书/模电四大圣经/01_教材与参考书/Gray.pdf",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 77046305,
+   "sha256": "449b784ca36940781f12d9578bb2da0af759026ef5df6adf8a693240397b16d4",
+   "ext": ".pdf",
+   "flags": [
+    "copyright_review_book",
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "模电四大圣经/Gray.pdf",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/Gray.pdf",
+     "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/Gray.pdf",
+     "lfs": true
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "模电四大圣经/Gray.pdf",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/Gray.pdf",
+    "raw_url": "https://media.githubusercontent.com/media/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/Gray.pdf",
+    "lfs": true
+   }
+  },
+  {
+   "id": "m_01ba4719c80b6fe9",
+   "title": "模电四大圣经_目录占位",
+   "category": "版权待确认/教材与电子书",
+   "course": "模电四大圣经",
+   "path": "版权待确认/教材与电子书/模电四大圣经/01_教材与参考书/模电四大圣经_目录占位",
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "dedupe_key": "",
+   "size": 1,
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "ext": "(none)",
+   "flags": [
+    "copyright_review_book",
+    "no_license",
+    "source_no_selling_teacher_ppt",
+    "source_restricted_no_bulk_copy"
+   ],
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "模电四大圣经/.keep",
+     "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+     "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/.keep",
+     "raw_url": "https://raw.githubusercontent.com/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/.keep",
+     "lfs": false
+    },
+    {
+     "repo": "sbi",
+     "path": "课程资料/YJ40112-概率论与数理统计/通用资料/AMS归档/R/第六题.R",
+     "commit": "00ad475c1cbd6eef54c943889e96616848fb61a5",
+     "github_page_url": "https://github.com/UponNoise/AHU_SBI/blob/00ad475c1cbd6eef54c943889e96616848fb61a5/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/YJ40112-%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E9%80%9A%E7%94%A8%E8%B5%84%E6%96%99/AMS%E5%BD%92%E6%A1%A3/R/%E7%AC%AC%E5%85%AD%E9%A2%98.R",
+     "raw_url": "https://raw.githubusercontent.com/UponNoise/AHU_SBI/00ad475c1cbd6eef54c943889e96616848fb61a5/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/YJ40112-%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E9%80%9A%E7%94%A8%E8%B5%84%E6%96%99/AMS%E5%BD%92%E6%A1%A3/R/%E7%AC%AC%E5%85%AD%E9%A2%98.R",
+     "lfs": false
+    },
+    {
+     "repo": "sbi",
+     "path": "课程资料/常微分方程/通用资料/课件",
+     "commit": "00ad475c1cbd6eef54c943889e96616848fb61a5",
+     "github_page_url": "https://github.com/UponNoise/AHU_SBI/blob/00ad475c1cbd6eef54c943889e96616848fb61a5/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/%E9%80%9A%E7%94%A8%E8%B5%84%E6%96%99/%E8%AF%BE%E4%BB%B6",
+     "raw_url": "https://raw.githubusercontent.com/UponNoise/AHU_SBI/00ad475c1cbd6eef54c943889e96616848fb61a5/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/%E9%80%9A%E7%94%A8%E8%B5%84%E6%96%99/%E8%AF%BE%E4%BB%B6",
+     "lfs": false
+    }
+   ],
+   "primary_source": {
+    "repo": "ic",
+    "path": "模电四大圣经/.keep",
+    "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+    "github_page_url": "https://github.com/Tonyseth/AHU-IC-Design-personal-Repository/blob/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/.keep",
+    "raw_url": "https://raw.githubusercontent.com/Tonyseth/AHU-IC-Design-personal-Repository/91d9c3d93357d6f75cf01a548c0a232152b32046/%E6%A8%A1%E7%94%B5%E5%9B%9B%E5%A4%A7%E5%9C%A3%E7%BB%8F/.keep",
+    "lfs": false
+   }
+  }
+ ]
+}
